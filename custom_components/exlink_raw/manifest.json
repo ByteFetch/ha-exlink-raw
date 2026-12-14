@@ -1,0 +1,14 @@
+{
+  "domain": "exlink_raw",
+  "name": "Samsung ExLink Raw",
+  "codeowners": ["@ByteFetch"],
+  "config_flow": true,
+  "dependencies": ["samsung_exlink"],
+  "documentation": "https://github.com/ByteFetch/ha-exlink-raw",
+  "integration_type": "service",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/ByteFetch/ha-exlink-raw/issues",
+  "requirements": [],
+  "single_config_entry": true,
+  "version": "0.1.0"
+}

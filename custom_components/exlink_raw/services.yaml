@@ -1,0 +1,36 @@
+set_brightness:
+  fields:
+    value:
+      required: true
+      selector:
+        number:
+          min: 0
+          max: 50
+          step: 1
+          mode: box
+    config_entry_id:
+      selector:
+        config_entry:
+          integration: samsung_exlink
+send_raw:
+  fields:
+    cmd1:
+      required: true
+      selector:
+        number: {min: 0, max: 255, mode: box}
+    cmd2:
+      required: true
+      selector:
+        number: {min: 0, max: 255, mode: box}
+    cmd3:
+      required: true
+      selector:
+        number: {min: 0, max: 255, mode: box}
+    value:
+      required: true
+      selector:
+        number: {min: 0, max: 255, mode: box}
+    config_entry_id:
+      selector:
+        config_entry:
+          integration: samsung_exlink
